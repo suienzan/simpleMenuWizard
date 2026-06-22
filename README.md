@@ -1,4 +1,4 @@
-# simpleMenuWizard
+# simpleMenuWizard (with highly opinionated defaults)
 Hide default context menu items in Firefox release versions
 
 ---

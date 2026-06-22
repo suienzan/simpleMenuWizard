@@ -11,8 +11,10 @@
 /* #context-openlinkincurrent,            /* Open Link                        */
 /* #context-copy,                         /* Copy                             */
 /* #context-selectall,                    /* Select All                       */
-/* #context-print-selection,              /* Print Selection                  */
-/* #context-sep-selectall,                /************ Separator *************/
+#context-print-selection,              /* Print Selection                  */
+#context-sep-selectall,                /************ Separator *************/
+#context-copy-link-to-highlight,       /* Copy Link to Highlight           */
+#context-sep-highlights,               /************ Separator *************/
 /* #context-take-screenshot,              /* Take Screenshot                  */
 /* #context-sep-screenshots,              /************ Separator *************/
 /* #context-searchselect,                 /* Search [Google] for "[selected]" */
