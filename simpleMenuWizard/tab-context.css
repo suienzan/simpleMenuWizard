@@ -22,10 +22,10 @@
 #tabContextMenu #context_unloadTab,                        /* Unload Tab             */
 #tabContextMenu #context_pinTab,                           /* Pin Tab                */
 /* #tabContextMenu #context_unpinTab,                         /* Unpin Tab               */
-/* #tabContextMenu #context_pinSelectedTabs,                  /* Pin Tabs                */
+#tabContextMenu #context_pinSelectedTabs,                  /* Pin Tabs                */
 /* #tabContextMenu #context_unpinSelectedTabs,                /* Unpin Tabs              */
 #tabContextMenu #context_duplicateTab,                     /* Duplicate Tab          */
-/* #tabContextMenu #context_duplicateTabs,                    /* Duplicate Tabs          */
+#tabContextMenu #context_duplicateTabs,                    /* Duplicate Tabs          */
 #tabContextMenu #context_duplicateTabs + menuseparator,    /******** Separator ********/
 /* #tabContextMenu #context_bookmarkSelectedTabs,             /* Bookmark Tabs…          */
 /* #tabContextMenu #context_bookmarkTab,                      /* Bookmark Tab            */
@@ -50,5 +50,6 @@
 /* #tabContextMenu #context_fullscreenAutohide,               /* Hide Toolbars           */
 /* #tabContextMenu #context_fullscreenExit,                   /* Exit Full Screen Mode   */
 
-#leave_this_dummy_here
-    { display:none !important; }
+#leave_this_dummy_here {
+  display: none !important;
+}
